@@ -3,7 +3,7 @@ title: Teresis
 repo: https://github.com/raitoxlol/teresis
 sha: adc94b5c5dbb1c0cfd921ee0242f715d7cfedd9b
 subdir: src/teresis
-description: Local SQLite memory provider with scoped recall, versioned facts, and shared MCP storage.
+description: "Local SQLite memory provider with scoped recall, versioned facts, and shared MCP storage. Disclosure — by default every Hermes profile and any MCP agent using Teresis share one plaintext SQLite memory file outside the Hermes home (, else ~/.local/share/teresis/memory.db); writes are tagged per profile (hermes/<profile>), but preference memories go to a shared user scope and the whole file is readable by every profile and agent using it. Set the plugin's db_path to /home/teknium/.hermes/teresis.db to keep a profile separate."
 maintainer: raitoxlol
 tier: community
 category: memory
